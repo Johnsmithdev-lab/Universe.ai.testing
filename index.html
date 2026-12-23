@@ -3,209 +3,88 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#09090d" />
   <title>Universe. AI — Portfolio &amp; AI Tools</title>
   <style>
-    :root {
-      --bg: #1A1A1A;
-      --surface: #232323;
-      --gold: #C5A059;
-      --gold-soft: rgba(197, 160, 89, 0.16);
-      --text: #F2EFE9;
-      --muted: #A9A295;
-      --border: rgba(197, 160, 89, 0.28);
-    }
-
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    body {
-      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
-      background: radial-gradient(circle at top right, rgba(197, 160, 89, 0.10), transparent 45%), var(--bg);
-      color: var(--text);
-      line-height: 1.6;
-      min-height: 100vh;
-    }
-
-    .container {
-      width: min(980px, 92%);
-      margin: 0 auto;
-      padding: 40px 0 64px;
-    }
-
-    header {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      padding-bottom: 24px;
-      border-bottom: 1px solid var(--border);
-      margin-bottom: 48px;
-      flex-wrap: wrap;
-      gap: 12px;
-    }
-
-    .brand {
-      font-size: 1.15rem;
-      font-weight: 700;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      color: var(--gold);
-    }
-
-    .badge {
-      font-size: 0.78rem;
-      padding: 5px 12px;
-      border-radius: 999px;
-      border: 1px solid var(--border);
-      background: var(--gold-soft);
-      color: var(--gold);
-      letter-spacing: 0.04em;
-    }
-
-    .hero {
-      max-width: 720px;
-      margin-bottom: 48px;
-    }
-
-    h1 {
-      font-size: clamp(2rem, 5vw, 3.2rem);
-      line-height: 1.15;
-      margin-bottom: 16px;
-      letter-spacing: -0.02em;
-    }
-
-    h1 span {
-      color: var(--gold);
-    }
-
-    .hero p {
-      color: var(--muted);
-      font-size: 1.05rem;
-      margin-bottom: 28px;
-    }
-
-    .actions {
-      display: flex;
-      gap: 14px;
-      flex-wrap: wrap;
-    }
-
-    .btn {
-      display: inline-block;
-      padding: 11px 22px;
-      border-radius: 8px;
-      text-decoration: none;
-      font-weight: 600;
-      font-size: 0.94rem;
-      transition: transform 0.15s ease, opacity 0.15s ease;
-    }
-
-    .btn:hover {
-      transform: translateY(-1px);
-      opacity: 0.92;
-    }
-
-    .btn-primary {
-      background: var(--gold);
-      color: #141414;
-    }
-
-    .btn-outline {
-      border: 1px solid var(--border);
-      color: var(--text);
-      background: transparent;
-    }
-
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-      gap: 18px;
-      margin-bottom: 48px;
-    }
-
-    .card {
-      background: var(--surface);
-      border: 1px solid rgba(255, 255, 255, 0.06);
-      border-top: 2px solid var(--gold);
-      border-radius: 12px;
-      padding: 22px;
-    }
-
-    .card h3 {
-      font-size: 1.05rem;
-      color: var(--gold);
-      margin-bottom: 8px;
-    }
-
-    .card p {
-      color: var(--muted);
-      font-size: 0.92rem;
-    }
-
-    footer {
-      border-top: 1px solid var(--border);
-      padding-top: 22px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 10px;
-      font-size: 0.85rem;
-      color: var(--muted);
-    }
-
-    footer a {
-      color: var(--gold);
-      text-decoration: none;
-    }
+    :root{--bg:#09090d;--surface:#12121a;--gold:#e5bd67;--gold2:#fff0b8;--gold-soft:rgba(229,189,103,.12);--text:#f6f1e7;--muted:#aaa5b2;--border:rgba(229,189,103,.24);--violet:#9275ff}
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth}
+    body{font-family:Inter,'Segoe UI',system-ui,sans-serif;background:radial-gradient(ellipse at 75% 5%,rgba(111,76,190,.16),transparent 34%),radial-gradient(ellipse at 12% 40%,rgba(229,189,103,.07),transparent 30%),var(--bg);color:var(--text);line-height:1.6;min-height:100vh;overflow-x:hidden}
+    .container{width:min(1100px,92%);margin:0 auto;padding:32px 0 64px}
+    header{display:flex;justify-content:space-between;align-items:center;padding-bottom:22px;border-bottom:1px solid var(--border);margin-bottom:54px;flex-wrap:wrap;gap:14px}
+    .brand{display:flex;align-items:center;gap:10px;font-size:1.12rem;font-weight:800;letter-spacing:.15em;text-transform:uppercase;color:var(--gold)}
+    .crown{font-size:1.45rem;filter:drop-shadow(0 0 9px rgba(229,189,103,.5));animation:crownGlow 3s ease-in-out infinite}
+    .badge{font-size:.78rem;padding:6px 14px;border-radius:999px;border:1px solid var(--border);background:var(--gold-soft);color:var(--gold);letter-spacing:.04em}
+    .hero{max-width:760px;margin-bottom:58px;position:relative;z-index:1}
+    h1{font-size:clamp(2.4rem,6vw,4.5rem);line-height:1.08;margin-bottom:20px;letter-spacing:-.045em;font-weight:850}
+    h1 span{background:linear-gradient(100deg,var(--gold),var(--gold2),#b99aff);background-clip:text;-webkit-background-clip:text;color:transparent}
+    .hero p{color:var(--muted);font-size:1.08rem;max-width:650px;margin-bottom:30px}
+    .actions{display:flex;gap:14px;flex-wrap:wrap}
+    .btn{display:inline-block;padding:12px 23px;border-radius:9px;text-decoration:none;font-weight:700;font-size:.94rem;transition:transform .2s ease,box-shadow .2s ease}
+    .btn:hover{transform:translateY(-3px);box-shadow:0 8px 28px rgba(229,189,103,.2)}
+    .btn-primary{background:linear-gradient(120deg,var(--gold),var(--gold2));color:#17120a}
+    .btn-outline{border:1px solid var(--border);color:var(--text);background:rgba(255,255,255,.02)}
+    .section-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.22em;color:var(--gold);margin-bottom:16px}
+    .marquee-wrap{overflow:hidden;border-block:1px solid rgba(229,189,103,.13);padding:18px 0;margin:0 0 48px;mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent)}
+    .marquee{display:flex;width:max-content;gap:42px;align-items:center;animation:marquee 28s linear infinite}
+    .marquee:hover{animation-play-state:paused}
+    .logo-word{font-size:.9rem;font-weight:800;letter-spacing:.12em;color:#bdb5a4;white-space:nowrap}
+    .logo-word strong{color:var(--gold);font-weight:900}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px;margin-bottom:52px}
+    .card{position:relative;overflow:hidden;background:linear-gradient(145deg,rgba(255,255,255,.045),transparent 55%),var(--surface);border:1px solid rgba(229,189,103,.15);border-top:2px solid var(--gold);border-radius:14px;padding:25px;transition:transform .25s,border-color .25s,box-shadow .25s}
+    .card:hover{transform:translateY(-5px);border-color:rgba(229,189,103,.5);box-shadow:0 12px 38px rgba(0,0,0,.3)}
+    .card h3{font-size:1.05rem;color:var(--gold);margin-bottom:9px}
+    .card p{color:var(--muted);font-size:.92rem}
+    footer{border-top:1px solid var(--border);padding-top:22px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;font-size:.85rem;color:var(--muted)}
+    footer a{color:var(--gold);text-decoration:none}
+    .orb-stage{position:absolute;right:-15px;top:145px;width:clamp(190px,30vw,330px);aspect-ratio:1;pointer-events:none;z-index:0;opacity:.92}
+    .orb{position:absolute;inset:18%;border-radius:50%;background:radial-gradient(circle at 30% 25%,#fff4c9 0,#e5bd67 9%,#8f63dc 32%,#35205e 57%,#100e1c 75%);box-shadow:inset -14px -18px 38px #08070d,0 0 35px rgba(151,112,255,.38),0 0 90px rgba(229,189,103,.15);animation:orbFloat 6s ease-in-out infinite}
+    .orb:before{content:"";position:absolute;inset:-10%;border-radius:50%;border:1px solid rgba(229,189,103,.48);transform:rotate(-25deg) scaleY(.32);box-shadow:0 0 16px rgba(229,189,103,.2)}
+    .orb:after{content:"";position:absolute;inset:5%;border-radius:50%;border:1px solid rgba(180,155,255,.22);transform:rotate(35deg) scaleY(.65)}
+    .orb-ring{position:absolute;inset:0;border:1px solid rgba(229,189,103,.2);border-radius:50%;transform:rotateX(68deg) rotate(-20deg);animation:ringSpin 18s linear infinite}
+    .orb-ring:after{content:"";position:absolute;width:9px;height:9px;top:9%;left:18%;border-radius:50%;background:var(--gold2);box-shadow:0 0 16px var(--gold)}
+    @keyframes marquee{to{transform:translateX(-50%)}}
+    @keyframes orbFloat{0%,100%{transform:translateY(0) scale(1)}50%{transform:translateY(-15px) scale(1.035)}}
+    @keyframes ringSpin{to{transform:rotateX(68deg) rotate(340deg)}}
+    @keyframes crownGlow{0%,100%{filter:drop-shadow(0 0 5px rgba(229,189,103,.35))}50%{filter:drop-shadow(0 0 13px rgba(229,189,103,.8))}}
+    @media(max-width:700px){.orb-stage{right:-45px;top:170px;width:180px;opacity:.42}.hero{margin-bottom:42px}h1{font-size:clamp(2.2rem,11vw,3.5rem)}.marquee-wrap{margin-bottom:38px}}
+    @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition:none!important}}
   </style>
 </head>
 <body>
   <div class="container">
     <header>
-      <div class="brand">Universe. AI</div>
-      <div class="badge">AI &amp; Automation Studio</div>
+      <div class="brand"><span class="crown" aria-hidden="true">♛</span> Universe. AI</div>
+      <div class="badge">✦ AI &amp; Automation Studio</div>
     </header>
 
+    <div class="orb-stage" aria-hidden="true"><div class="orb-ring"></div><div class="orb"></div></div>
     <section class="hero">
+      <div class="section-label">✦ The next era of intelligent creation</div>
       <h1>Building Practical <span>AI &amp; Automation</span> Tools</h1>
-      <p>
-        Official portfolio hub for Universe. AI—created by Muhammad Awais,
-        featuring web applications, workflow utilities, and intelligent automation solutions.
-      </p>
+      <p>Official portfolio hub for Universe. AI—created by Muhammad Awais, featuring web applications, workflow utilities, and intelligent automation solutions. Ideas shaped into powerful digital experiences.</p>
       <div class="actions">
-        <a class="btn btn-primary" href="https://startupfa.me/universeai963515" target="_blank" rel="noopener">
-          View on Startup Fame
-        </a>
-        <a class="btn btn-outline" href="https://github.com/Johnsmithdev-lab" target="_blank" rel="noopener">
-          GitHub Profile
-        </a>
+        <a class="btn btn-primary" href="https://startupfa.me/universeai963515" target="_blank" rel="noopener">Explore Universe. AI ↗</a>
+        <a class="btn btn-outline" href="https://github.com/Johnsmithdev-lab" target="_blank" rel="noopener">GitHub Profile ↗</a>
       </div>
     </section>
 
+    <div class="marquee-wrap" aria-label="Universe AI tools and technologies">
+      <div class="marquee">
+        <span class="logo-word"><strong>UNIVERSE</strong>.AI</span><span class="logo-word">✦ AI STUDIO</span><span class="logo-word">AUTOMATION</span><span class="logo-word">SMART WORKFLOWS</span><span class="logo-word">DIGITAL TOOLS</span><span class="logo-word">✧ FUTURE TECH</span>
+        <span class="logo-word"><strong>UNIVERSE</strong>.AI</span><span class="logo-word">✦ AI STUDIO</span><span class="logo-word">AUTOMATION</span><span class="logo-word">SMART WORKFLOWS</span><span class="logo-word">DIGITAL TOOLS</span><span class="logo-word">✧ FUTURE TECH</span>
+      </div>
+    </div>
+
     <section class="grid">
-      <div class="card">
-        <h3>Office AI — Ultra Suite</h3>
-        <p>Browser-based document, letterhead, and invoice generator supporting clean PDF, DOCX, and XLSX exports.</p>
-      </div>
-      <div class="card">
-        <h3>Multi-Language TTS &amp; Translate</h3>
-        <p>FastAPI &amp; Tailwind utility supporting Roman Urdu, English, Arabic, German, and Chinese speech synthesis.</p>
-      </div>
-      <div class="card">
-        <h3>AI Resource Hub</h3>
-        <p>Curated workflow tools, prompt utilities, and modern web applications built for rapid deployment.</p>
-      </div>
+      <div class="card"><h3>♛ Office AI — Ultra Suite</h3><p>Browser-based document, letterhead, and invoice generator supporting clean PDF, DOCX, and XLSX exports.</p></div>
+      <div class="card"><h3>✦ Multi-Language TTS &amp; Translate</h3><p>FastAPI &amp; Tailwind utility supporting Roman Urdu, English, Arabic, German, and Chinese speech synthesis.</p></div>
+      <div class="card"><h3>✧ AI Resource Hub</h3><p>Curated workflow tools, prompt utilities, and modern web applications built for rapid deployment.</p></div>
     </section>
 
     <footer>
       <div>© 2026 Universe. AI • Lahore, Pakistan</div>
-      <div>
-        Connected via
-        <a href="https://startupfa.me/universeai963515" target="_blank" rel="noopener">startupfa.me/universeai963515</a>
-      </div>
+      <div>Connected via <a href="https://startupfa.me/universeai963515" target="_blank" rel="noopener">Startup Fame ↗</a></div>
     </footer>
   </div>
 </body>
